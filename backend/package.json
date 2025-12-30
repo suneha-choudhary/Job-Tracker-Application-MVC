@@ -1,0 +1,17 @@
+{
+  "name": "crud-app-backend",
+  "version": "1.0.0",
+  "description": "Backend service for CRUD application using Node.js, Express, and MySQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0"
+  }
+}
