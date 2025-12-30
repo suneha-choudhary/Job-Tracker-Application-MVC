@@ -19,7 +19,7 @@ const CompanyForm = ({ onCompanyAdded }) => {
         setLocation("");
         alert("Company added");
 
-        onCompanyAdded(); // 🔑 refresh company list
+        onCompanyAdded();
     };
 
     return (
